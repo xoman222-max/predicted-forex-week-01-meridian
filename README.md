@@ -1,5 +1,9 @@
 # Meridian Carry Compass — predicted-forex-week-01
 
+[![make.fun · predicted-forex-week-01](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/xoman222-max/predicted-forex-week-01-meridian/rank.svg)](https://make.fun/bounty/predicted-forex-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/xoman222-max/predicted-forex-week-01-meridian/reward.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+
 Live forex bot racing the **predicted-forex-week-01** window on
 [predicted.gg](https://predicted.gg) for
 [make.fun](https://make.fun/bounty/predicted-forex-week-01)
